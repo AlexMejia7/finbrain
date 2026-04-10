@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1002443472208",
+    "project_id": "finbrain-e20f3",
+    "storage_bucket": "finbrain-e20f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002443472208:android:02de5a5eeef2921be2c055",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeucRm0GcTKw9hCbBQ4bBm-3UPyf6WIyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
